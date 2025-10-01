@@ -140,6 +140,7 @@
             btnconfirmar.TabIndex = 9;
             btnconfirmar.Text = "confirmar";
             btnconfirmar.UseVisualStyleBackColor = false;
+            btnconfirmar.Click += btnconfirmar_Click;
             // 
             // label4
             // 
@@ -212,7 +213,7 @@
             // 
             // dateTimePicker1
             // 
-            dateTimePicker1.Location = new Point(58, 427);
+            dateTimePicker1.Location = new Point(109, 338);
             dateTimePicker1.Name = "dateTimePicker1";
             dateTimePicker1.Size = new Size(250, 36);
             dateTimePicker1.TabIndex = 17;
