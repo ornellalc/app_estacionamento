@@ -10,24 +10,21 @@ namespace estacionamento.objeto
 {
     public class conexao
     {
-        //variaveis de conexao
+        static private string banco = "gerenciamento"; // Certifique-se que é exatamente isso
+
         static private string servidor = "localhost";
-        static private string banco = "gerenciamento";
+      
         static private string usuario = "root";
         static private string senha = "";
+
+        static private string conexaobd = $"server={servidor};database={banco};user id={usuario};password={senha}";
         public MySqlConnection conexaoProjeto = null;
-
-        static private string conexaobd = "server=" + servidor + ";database="
-            + banco + ";user id=" + usuario + ";password=" + senha;
-
-        //metodo de conexao com o banco de dados
 
         public MySqlConnection getConexao()
         {
             conexaoProjeto = new MySqlConnection(conexaobd);
             return conexaoProjeto;
         }
-
 
         public DataTable obterdados(string sql)
         {
@@ -47,7 +44,6 @@ namespace estacionamento.objeto
             {
                 conexaoProjeto.Open();
                 MySqlCommand cmd = new MySqlCommand(sql, conexaoProjeto);
-                //montar as infos passadas
                 for (int i = 0; i < valores.Length; i++)
                 {
                     cmd.Parameters.AddWithValue(campos[i], valores[i]);
@@ -55,14 +51,12 @@ namespace estacionamento.objeto
                 registro = cmd.ExecuteNonQuery();
                 conexaoProjeto.Close();
                 return registro;
-
             }
             catch (Exception ex)
             {
                 throw new Exception(ex.Message);
             }
-
         }
-
     }
 }
+

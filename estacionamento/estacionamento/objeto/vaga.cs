@@ -9,32 +9,30 @@ using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace estacionamento.objeto
 {
-    public class vaga
-    {
-        public int id;
-        public int numero;
-        public string status;
-        public DateTime horario;
-        public MySqlConnection conexaoProjeto = null;
-
-
-        public bool cadastrar(conexao conexao)
+    
+        public class vaga
         {
-            bool resultado = false;
+            public int id;
+            public int numero;
+            public string status;
+            public DateTime horario;
 
-            string sql = "insert into financeiro (numero,status,horario)" +
-                " values(@numero, @status, @horario)";
-            string[] campos = { "@status", "@numero", "@horario" };
-            object[] valores = { status, numero, horario };
-            if (conexao.cadastrar(campos, valores, sql) >= 1)
+            public bool cadastrar(conexao conexao)
             {
-                resultado = true;
-            }
-            return resultado;
+                bool resultado = false;
+                string sql = "INSERT INTO vaga (numero, status, horario) VALUES (@numero, @status, @horario)";
+                string[] campos = { "@numero", "@status", "@horario" };
+                object[] valores = { numero, status, horario };
 
+                if (conexao.cadastrar(campos, valores, sql) >= 1)
+                {
+                    resultado = true;
+                }
+                return resultado;
+            }
         }
     }
-}
+
 
 
 

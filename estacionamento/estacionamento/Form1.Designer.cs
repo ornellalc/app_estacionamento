@@ -34,8 +34,6 @@
             txtcor = new TextBox();
             label3 = new Label();
             txtmodelo = new TextBox();
-            chkentrada = new CheckBox();
-            chksaida = new CheckBox();
             btnconfirmar = new Button();
             label4 = new Label();
             label5 = new Label();
@@ -45,6 +43,7 @@
             label7 = new Label();
             label8 = new Label();
             dateTimePicker1 = new DateTimePicker();
+            cmbstatus = new ComboBox();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
             // 
@@ -102,30 +101,6 @@
             txtmodelo.Size = new Size(140, 36);
             txtmodelo.TabIndex = 6;
             // 
-            // chkentrada
-            // 
-            chkentrada.AutoSize = true;
-            chkentrada.Font = new Font("Dubai", 9F);
-            chkentrada.Location = new Point(62, 390);
-            chkentrada.Margin = new Padding(3, 5, 3, 5);
-            chkentrada.Name = "chkentrada";
-            chkentrada.Size = new Size(81, 29);
-            chkentrada.TabIndex = 7;
-            chkentrada.Text = "entrada";
-            chkentrada.UseVisualStyleBackColor = true;
-            // 
-            // chksaida
-            // 
-            chksaida.AutoSize = true;
-            chksaida.Font = new Font("Dubai", 9F);
-            chksaida.Location = new Point(177, 390);
-            chksaida.Margin = new Padding(3, 5, 3, 5);
-            chksaida.Name = "chksaida";
-            chksaida.Size = new Size(65, 29);
-            chksaida.TabIndex = 8;
-            chksaida.Text = "saida";
-            chksaida.UseVisualStyleBackColor = true;
-            // 
             // btnconfirmar
             // 
             btnconfirmar.BackColor = Color.DarkOrchid;
@@ -154,11 +129,11 @@
             // 
             label5.AutoSize = true;
             label5.Font = new Font("Dubai", 10.2F);
-            label5.Location = new Point(58, 483);
+            label5.Location = new Point(52, 403);
             label5.Name = "label5";
-            label5.Size = new Size(164, 29);
+            label5.Size = new Size(61, 29);
             label5.TabIndex = 11;
-            label5.Text = "Vaga: (ocupada/livre)";
+            label5.Text = "Status:";
             // 
             // label6
             // 
@@ -181,6 +156,7 @@
             dataGridView1.RowHeadersWidth = 51;
             dataGridView1.Size = new Size(396, 251);
             dataGridView1.TabIndex = 13;
+            dataGridView1.CellContentClick += dataGridView1_CellContentClick;
             // 
             // txtid
             // 
@@ -213,10 +189,18 @@
             // 
             // dateTimePicker1
             // 
-            dateTimePicker1.Location = new Point(109, 338);
+            dateTimePicker1.Location = new Point(126, 339);
             dateTimePicker1.Name = "dateTimePicker1";
             dateTimePicker1.Size = new Size(250, 36);
             dateTimePicker1.TabIndex = 17;
+            // 
+            // cmbstatus
+            // 
+            cmbstatus.FormattingEnabled = true;
+            cmbstatus.Location = new Point(126, 395);
+            cmbstatus.Name = "cmbstatus";
+            cmbstatus.Size = new Size(151, 37);
+            cmbstatus.TabIndex = 18;
             // 
             // Form1
             // 
@@ -224,6 +208,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Thistle;
             ClientSize = new Size(903, 573);
+            Controls.Add(cmbstatus);
             Controls.Add(dateTimePicker1);
             Controls.Add(label8);
             Controls.Add(txtid);
@@ -233,8 +218,6 @@
             Controls.Add(label5);
             Controls.Add(label4);
             Controls.Add(btnconfirmar);
-            Controls.Add(chksaida);
-            Controls.Add(chkentrada);
             Controls.Add(txtmodelo);
             Controls.Add(label3);
             Controls.Add(txtcor);
@@ -245,6 +228,7 @@
             Margin = new Padding(3, 5, 3, 5);
             Name = "Form1";
             Text = "Form1";
+            Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);
             PerformLayout();
@@ -258,8 +242,6 @@
         private TextBox txtcor;
         private Label label3;
         private TextBox txtmodelo;
-        private CheckBox chkentrada;
-        private CheckBox chksaida;
         private Button btnconfirmar;
         private Label label4;
         private Label label5;
@@ -269,5 +251,6 @@
         private Label label7;
         private Label label8;
         private DateTimePicker dateTimePicker1;
+        private ComboBox cmbstatus;
     }
 }

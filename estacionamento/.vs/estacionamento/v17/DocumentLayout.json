@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{14FFA511-B02D-4BDA-8297-F1725D8430DD}|estacionamento\\estacionamento.csproj|c:\\users\\aluno\\documents\\github\\app_estacionamento\\estacionamento\\estacionamento\\objeto\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14FFA511-B02D-4BDA-8297-F1725D8430DD}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\objeto\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{14FFA511-B02D-4BDA-8297-F1725D8430DD}|estacionamento\\estacionamento.csproj|C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FFA511-B02D-4BDA-8297-F1725D8430DD}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FFA511-B02D-4BDA-8297-F1725D8430DD}|estacionamento\\estacionamento.csproj|C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{14FFA511-B02D-4BDA-8297-F1725D8430DD}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{14FFA511-B02D-4BDA-8297-F1725D8430DD}|estacionamento\\estacionamento.csproj|C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\estacionamento\\objeto\\conexao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -15,12 +19,8 @@
       "RelativeMoniker": "D:0:0:{14FFA511-B02D-4BDA-8297-F1725D8430DD}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\objeto\\vaga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{14FFA511-B02D-4BDA-8297-F1725D8430DD}|estacionamento\\estacionamento.csproj|C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14FFA511-B02D-4BDA-8297-F1725D8430DD}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{14FFA511-B02D-4BDA-8297-F1725D8430DD}|estacionamento\\estacionamento.csproj|c:\\users\\aluno\\documents\\github\\app_estacionamento\\estacionamento\\estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{14FFA511-B02D-4BDA-8297-F1725D8430DD}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{14FFA511-B02D-4BDA-8297-F1725D8430DD}|estacionamento\\estacionamento.csproj|C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\estacionamento\\objeto\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FFA511-B02D-4BDA-8297-F1725D8430DD}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\objeto\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,50 +30,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "conexao.cs",
               "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\estacionamento\\objeto\\conexao.cs",
               "RelativeDocumentMoniker": "estacionamento\\objeto\\conexao.cs",
               "ToolTip": "C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\estacionamento\\objeto\\conexao.cs",
               "RelativeToolTip": "estacionamento\\objeto\\conexao.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAgAAAA",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAAwA8AAAAGAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-29T13:55:40.471Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "carro.cs",
               "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\estacionamento\\objeto\\carro.cs",
               "RelativeDocumentMoniker": "estacionamento\\objeto\\carro.cs",
               "ToolTip": "C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\estacionamento\\objeto\\carro.cs",
               "RelativeToolTip": "estacionamento\\objeto\\carro.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAdAAAA",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAAwCAAAAAhAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-01T12:25:40.728Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "vaga.cs",
               "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\estacionamento\\objeto\\vaga.cs",
               "RelativeDocumentMoniker": "estacionamento\\objeto\\vaga.cs",
               "ToolTip": "C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\estacionamento\\objeto\\vaga.cs",
               "RelativeToolTip": "estacionamento\\objeto\\vaga.cs",
-              "ViewState": "AQIAAAoAAAAAAAAAAAAqwCUAAAAAAAAA",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAACIAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-01T12:17:44.741Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Projeto]",
               "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\estacionamento\\Form1.cs",
               "RelativeDocumentMoniker": "estacionamento\\Form1.cs",
@@ -85,13 +85,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\estacionamento\\Form1.cs",
               "RelativeDocumentMoniker": "estacionamento\\Form1.cs",
               "ToolTip": "C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\estacionamento\\Form1.cs",
               "RelativeToolTip": "estacionamento\\Form1.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAADYAAAAJAAAA",
+              "ViewState": "AQIAABUAAAAAAAAAAADwv1oAAAAMAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-29T12:24:09.083Z",
               "EditorCaption": ""

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "4Bbpmy+R6qYSz6BvnGz+MZEXYsR2PoLeT9h97+ZWe1M3Z436soXBmfhHW46qaYu+4N9R/QAtdMhLa1kxFyIH+Q==",
+  "dgSpecHash": "5dQzbU+jmvbNmDpBlI325qcUkqeaVld2VD2hpu5STxXVcC4HFui8RWOIyKAkinOVtDvnY9S9XFacs6kbCAvP+A==",
   "success": true,
   "projectFilePath": "C:\\Users\\Aluno\\Documents\\GitHub\\app_estacionamento\\estacionamento\\estacionamento\\estacionamento.csproj",
   "expectedPackageFiles": [
@@ -11,7 +11,7 @@
     "C:\\Users\\Aluno\\.nuget\\packages\\k4os.hash.xxhash\\1.0.8\\k4os.hash.xxhash.1.0.8.nupkg.sha512",
     "C:\\Users\\Aluno\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
     "C:\\Users\\Aluno\\.nuget\\packages\\microsoft.netcore.targets\\1.1.0\\microsoft.netcore.targets.1.1.0.nupkg.sha512",
-    "C:\\Users\\Aluno\\.nuget\\packages\\mysql.data\\9.4.0\\mysql.data.9.4.0.nupkg.sha512",
+    "C:\\Users\\Aluno\\.nuget\\packages\\mysql.data\\9.3.0\\mysql.data.9.3.0.nupkg.sha512",
     "C:\\Users\\Aluno\\.nuget\\packages\\system.buffers\\4.5.1\\system.buffers.4.5.1.nupkg.sha512",
     "C:\\Users\\Aluno\\.nuget\\packages\\system.configuration.configurationmanager\\8.0.0\\system.configuration.configurationmanager.8.0.0.nupkg.sha512",
     "C:\\Users\\Aluno\\.nuget\\packages\\system.diagnostics.diagnosticsource\\8.0.1\\system.diagnostics.diagnosticsource.8.0.1.nupkg.sha512",
